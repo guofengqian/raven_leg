@@ -22,7 +22,7 @@
     <rect x="0" y="0" width="636" height="32" rx="12" fill="#fff7ed"/>
     <rect x="0" y="20" width="636" height="12" fill="#fff7ed"/>
     <line x1="0" y1="32" x2="636" y2="32" stroke="#fed7aa" stroke-width="1"/>
-    <text x="318" y="21" text-anchor="middle" font-size="11.2" font-weight="800" fill="#9a3412">图 A.5 · 当末端接触力 f_c 的 x 分量为 1 N 时，广义力的第一个分量（水平力）为 1 N</text>
+    <text x="318" y="21" text-anchor="middle" font-size="11.2" font-weight="800" fill="#9a3412">图 A.5 · 当足端接触力 f_c 的 x 分量为 1 N 时，广义力的第一个分量（水平力）为 1 N</text>
 
     <!-- 内容区（单幅构图，与图 A.2 完全对称） -->
     <g transform="translate(0, 20)">
